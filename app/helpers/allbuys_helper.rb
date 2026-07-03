@@ -1,0 +1,2 @@
+module AllbuysHelper
+end

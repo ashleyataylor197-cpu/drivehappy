@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  year: 1
+  make: MyString
+  model: MyString
+  mpg: 1
+  colour: MyString
+  length: 1.5
+  width: 1.5
+  height: 1.5
+  company: one
+
+two:
+  year: 1
+  make: MyString
+  model: MyString
+  mpg: 1
+  colour: MyString
+  length: 1.5
+  width: 1.5
+  height: 1.5
+  company: two

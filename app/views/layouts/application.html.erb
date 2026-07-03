@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title><%= content_for(:title) || "DriveHappy.co.ja" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Project2">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <!--<%= stylesheet_link_tag :app %> , "data-turbo-track": "reload"-->
+    <!-- <%= javascript_importmap_tags %>-->
+
+  </head>
+  
+  <body>
+    <header>
+        <% if Time.current.hour < 12 %>
+            <%= stylesheet_link_tag "themeB", "data-turbo-track": "reload" %>
+            <% else %>
+            <%= stylesheet_link_tag "themeA", "data-turbo-track": "reload" %>
+        <% end %>
+        <nav>
+            <div class="brand">
+               
+                <%= image_tag "dhlogo.png", alt: "Logo" %>
+                <div class="nav-tile">
+                    <h1>DriveHappy.co.ja</h1>
+                     <p><%= "#{Time.current.strftime('%A')}, #{Time.current.day.ordinalize} of #{Time.current.strftime('%B %Y %I:%M%p')}"%></p>
+                </div>
+                <!--<%= link_to "DriveHappy.co.ja", root_path %>-->
+            </div>
+
+            <ul>
+                <li class="<%= 'active' if current_page?(root_path) %>"><%= link_to "Home", root_path %></li>
+                <li> <%= link_to "Search", "#{root_path}#SearchSection" %></li>
+                <li><%= link_to "Contact", "#{root_path}#ContactSection" %></li>
+                <li><%= link_to "Services", "#{root_path}#OtherServicesSection" %></li>
+                <li class="<%= 'active' if current_page?(allbuys_path) %>"><%= link_to "All Vehicles", allbuys_path %></li> <!--<li><%= link_to "Inventory", allbuys_path %></li>-->
+               
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <%= yield %>
+    </main>
+    <!--Footer Section-->
+    <footer id="FooterSection">
+        <div class="footer-links-container">
+            <h3>Quick Links</h3>
+            <nav>
+                <ul class="footer-links">
+                    <li><a href="#SearchSection"> Search </a> </li>
+                    <li><a href="#ContactSection"> Contact</a> </li>
+                    <li><a href="#OtherServicesSection">Services </a> </li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Copyright &copy;2026 DriveHappy.co.ja | All Rights Reserved</p>
+        </div>
+
+    </footer>
+  </body>
+</html>

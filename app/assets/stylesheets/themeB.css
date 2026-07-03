@@ -1,0 +1,470 @@
+/*Hello Sir, Alot of trial and error occured in both css files hence something in the code may seem redundant*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* Standard CSS*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    /*list-style: none;*/
+    
+}
+body{
+    
+    flex-wrap: wrap;
+    display:block;
+    font-family:"Inter",serif;
+    background-color: #fff;/*#f5f5f5*/
+    /*font-size: clamp(1rem, 1vw + 0.5rem, 1.125rem);*/
+
+}
+h2 {
+    color:#2d5a3d;
+    text-align: left;
+    padding:1.875rem;
+    word-spacing: 1px;
+    font-size: 30px;
+    font-weight: 300;
+    text-decoration: underline;
+}
+/* End of Standard*/
+
+
+/*Navigation Bar Css*/
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#2d5a3d;
+    color:#f8f6f0;
+    align-items: center;
+    padding: 20px 9%;
+    gap:30px;
+}
+.brand{
+    display: flex;
+    justify-content: center;
+}
+.brand img{
+    width: 10rem;
+    /*padding-right: 10px;*/
+}
+.brand h1{
+    font-weight: 600;
+    color:#f8f6f0;
+    font-size: 40px;
+
+}
+li{
+    display:inline-block;   
+}
+li a{
+    color:#f8f6f0;
+    font-size: 18px;
+    font-weight: 400;
+    margin-right: 25px;
+    padding: 2rem 1.25rem;
+}
+
+.active a {
+    color:#2d5a3d;
+    background:#ffffff ;
+    padding: 0.50rem;
+    border-radius: 6px; ;
+}
+
+nav a:hover,
+nav a:focus
+{
+    color:#2d5a3d;
+    background:#ffffff ;
+    padding: 0.50rem;
+    border-radius: 6px; ;
+}
+/*End of Nav Bar*/
+
+/*Top Of Page */
+#top-of-page{
+    background-image: url("pexels-aleksey-kuprikov-1883853-3786091.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    /*position: relative;*/
+    /*width: 100%;
+    min-height: 50vh;*/
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left:80px;
+    font-size:16px;
+
+}
+.top-content{ /*Glass box container for slogan and description*/
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    z-index: 1;
+    margin: 25px;
+}
+.top-content p{
+    color:#e8e6e0;
+    font-weight: 600;
+}
+
+
+#top-of-page h2{
+    color:#e8e6e0;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* End of Top of Page Section*/
+
+/* Back to Top Button*/
+.go-to-top-container {
+    text-align: right;
+    margin-top: 1.5rem;
+    padding: 2rem;
+    /*position: fixed;*/
+    display: flex;
+    justify-content: flex-end;
+    transition: 0.2s ease-in-out;
+    
+}
+.go-to-top {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    background-color:  #2d5a3d;
+    padding:0.625rem;
+}
+
+.go-to-top:hover {
+    color:#fff;
+    background:#f8b324 ;
+    padding: 0.50rem;
+    border-radius: 6px; ;
+}
+
+
+
+
+
+/*Full Search Section*/
+.search-container{ /*this controls the h2 header and form*/
+    
+    margin: 2rem 10%; 
+    padding:16px;
+    display: flex;
+    flex-direction: column;
+    background-color: #e8e6e0;
+    justify-content: center;
+    align-content: center;
+    max-height: 500px;
+}
+.main-search,
+details .adv-search{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    /*gap: 15px;*/
+    justify-content: space-between;
+    
+}
+
+details{
+    padding-top: 2%;
+}
+
+.adv-search{
+    padding: 1%;
+}
+
+.search-field{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.search-field label{
+    flex:1;
+    font-weight: 600;
+    padding-bottom:10px;
+    color:#2d5a3d;
+}
+.search-field select,
+.search-field input{
+    width: 90%;
+    font-size: 14px;
+    padding: 6px 4px;
+    border: none;
+    border: 1px solid #2d5a3d;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+.button-row{
+    text-align: center;
+}
+
+.button-row button{
+    padding: 12px 30px;
+    background:#2d5a3d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.button-row button:hover{
+    padding: 12px 30px;
+    background:#f8b324;
+    color: #2d5a3d;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.sort-results{
+    padding-bottom: 10px;
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+.sort-results select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius: 5px;
+    width:150px;
+    height: 40px;
+}
+/*End of full search section*/
+
+/*Result Section*/
+/*Result Section*/
+#ResultsSection {
+    display: flex;
+    flex-direction: column;
+    padding: 0 10%;
+}
+.results-table {
+    width: 100%;
+}
+.results-table tr {
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.results-table td {
+    padding: 1.5rem;
+    vertical-align: top;
+    color: #14213d;
+}
+.image-cell {
+    width: 220px;
+}
+
+.table-image {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+.details-cell {
+    width: 65%;
+}
+
+.details-cell h3 {
+    margin-bottom: 10px;
+}
+
+.details-cell p {
+    margin: 0.4rem 0;
+}
+
+/*End of Result Section*/
+
+/*Contact Section*/
+#ContactSection {
+    padding: 5% 20%;
+    color:#2d5a3d;
+    background-color: #f8f6f0;
+}
+.contact-container {
+
+    display: flex;
+    flex-direction: column;
+    /*grid-template-columns: repeat(2, 1fr);*/
+    gap: 2rem;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 0 auto;   
+   
+}
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    
+}
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+.contact-list {
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-list li {
+    display: flex;
+    justify-content: space-between;
+}
+.contact-map iframe {
+    width: 60%;
+    height: 200px;
+    border: 0;
+    border-radius: 10px;
+}
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 0.5rem;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+}
+.contact-details h3 {
+    font-size: 35px;
+    margin-bottom: 1rem;
+    color: #2d5a3d;
+}
+.email{
+    text-decoration: none;
+    color: #2d5a3d;
+    border-radius: 2px;
+  
+}
+.email:hover{
+    color: #f8b324;
+    
+}
+ 
+/*Services Section*/
+#OtherServicesSection{
+    
+   padding-left: 10%;
+   padding-right: 10%;
+   padding-top:5%;
+   height: auto; 
+   flex-wrap: wrap;
+   background-color: #e8e6e0;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* repeat 3 columns, each a fraction of the screen*/
+    gap: 20px;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.card {
+    background: #ffffff;
+    border-radius: 0.625rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* control how each element on the car is placed*/
+}
+
+.card-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    justify-content: center;
+}
+
+.card-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    color:#2d5a3d;
+    flex:1;
+}
+
+.card-title {
+    margin-top: 0;
+}
+
+.card-button {
+    margin-top: auto;
+    padding: 0.625rem;
+    text-align: center;
+    background:  #2d5a3d;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.3125rem;
+}
+/*End of Services Section*/
+
+/*footer section*/
+#FooterSection{
+    background-color: #2d5a3d;
+    color:#f8f6f0;
+    text-align: center;
+    padding: 2.5rem;
+   /* border: 3px solid #f8b324;*/
+}
+
+.footer-links{
+    display: flex; /* allows elements in the ul to align horizontally*/ 
+    list-style: none;
+    gap:2rem;
+    flex: 1;
+   /* padding-top: 30px;  */
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0.5rem;
+}
+.footer-bottom p{
+    padding-bottom: 0.75rem;
+}
+
+/*End of Footer*/
+
+.results-container{
+    width:100%;
+    /*overflow-x: auto;*/
+}
+
+.all-buy-table {
+    width: 100%;
+    /*min-width: 90rem;*/
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.all-buy-table tr {
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.all-buy-table td {
+    padding: 1.5rem;
+    vertical-align: top;
+    color: #14213d;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}

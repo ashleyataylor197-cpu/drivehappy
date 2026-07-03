@@ -1,0 +1,326 @@
+<% content_for :title,"Home"%>
+        <!--Hero-->
+        <section id="top-of-page">
+            <div class="top-content">
+                <h2> Driving You To Your Dreams In Style</h2>
+                <p><strong>DriveHappy.Co.Ja</strong> is a vehicle import matching platform that connects Jamaican car
+                    buyers with trusted vehicle import companies specializing in quality vehicles from Europe and Asia.
+                </p>
+            </div>
+        </section>
+
+        <!--Search Section-->
+        <section id="SearchSection">
+            <div class="search-container">
+                <h2> Search Our Inventory</h2>
+                <form class="form">
+                    <div class="main-search">
+                        <div class="search-field">
+                            <label for="make">Make: </label>
+                            <select id="make">
+                                <option>Toyota</option>
+                                <option>Honda</option>
+                                <option>Mercedes</option>
+                                <option>Audi</option>
+                            </select>
+                        </div>
+                        <div class="search-field">
+                            <label for="model"> Model: </label>
+                            <select id="model">
+                                <option>Corolla</option>
+                                <option>Corolla</option>
+                                <option>Rav4</option>
+                                <option>Rav4</option>
+                                <option>Camry</option>
+                                <option>Raize</option>
+                            </select>
+                        </div>
+
+                        <div class="search-field">
+                            <label> Year </label>
+                            <div class="range-inputs">
+                                <input type="number" placeholder="From Year">
+                                <input type="number" placeholder="From To">
+                            </div>
+                        </div>
+                        <div class="search-field">
+                            <label for="vType"> Vehicle Type: </label>
+                            <select id="vType">
+                                <option>Sedan</option>
+                                <option>SUV</option>
+                                <option>Hatchback</option>
+                                <option>Truck</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <!--Advance Search-->
+                    <details>
+                        <summary> Advanced Filters</summary>
+                        <div class="adv-search">
+                            <div class="search-field">
+                                <label for="importer"> Importer Company: </label>
+                                <select id="importer">
+                                    <option>Kinston Importer</option>
+                                    <option>ABC Dealership</option>
+                                    <option>Highway Kings Auto</option>
+                                    <option>ATL AutoMobile</option>
+                                </select>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="importer"> Make: </label>
+                                <select id="advMake">
+                                    <option>Toyota</option>
+                                    <option>Honda</option>
+                                    <option>Mercedes</option>
+                                    <option>Audi</option>
+                                </select>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="advModel"> Model: </label>
+                                <select id="advModel">
+                                    <option>Corolla</option>
+                                    <option>Rav4</option>
+                                    <option>Camry</option>
+                                    <option>Raize</option>
+                                </select>
+                            </div>
+
+                            <div class="search-field">
+                                <label> Price Range </label>
+                                <div class="range-inputs">
+                                    <input type="number" placeholder="Min Price">
+                                    <input type="number" placeholder="Max Price">
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label> Fuel Economy </label>
+                                <div class="range-inputs">
+                                    <input type="number" placeholder="Min Fuel">
+                                    <input type="number" placeholder="Max Fuel">
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <div class="button-row">
+                        <button type="submit">Search</button>
+                    </div>
+
+                    <div class="sort-results">
+                        <label for="sortBy">Sort Results</label>
+                        <select id="sortBy">
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Make, Model</option>
+                            <option>Year, Make, Model</option>
+                            <option>Cubic Volume: Largest to Smallest</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+
+            <div id="ResultsSection">
+
+                <h2>Search Results</h2>
+                <div class="results-container">
+                    <table class="results-table">
+                        <tbody>
+                            <tr>
+                                <td class="image-cell">
+                                    <%= image_tag "result-car-one.jpg", alt: "Logo", class:"table-image"%>
+                                </td>
+
+                                <td class="details-cell">
+                                    <h3>Toyota Corolla (2022)</h3>
+
+                                    <p><strong>Importer:</strong> Kingston Imports</p>
+                                    <p><strong>Fuel Economy:</strong> 18 km/L</p>
+                                    <p><strong>Dimensions:</strong> W: 1780mm | H: 1435mm | L: 4630mm</p>
+                                    <p><strong>Colour:</strong> Blue</p>
+                                </td>
+
+                                <td class="price-cell">
+                                    <h3>$3,500,000</h3>
+                                    <p>Price in JMD</p>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="image-cell">
+                                    <!--<img src="./images/result-car-one.jpg" alt="Toyota Corolla" class="table-image">-->
+                                    <%= image_tag "result-car-one.jpg", alt: "Logo", class:"table-image"%>
+                                </td>
+
+                                <td class="details-cell">
+                                    <h3>Toyota Corolla (2022)</h3>
+
+                                    <p><strong>Importer:</strong> Kingston Imports</p>
+                                    <p><strong>Fuel Economy:</strong> 18 km/L</p>
+                                    <p><strong>Dimensions:</strong> W: 1780mm | H: 1435mm | L: 4630mm</p>
+                                    <p><strong>Colour:</strong> Blue</p>
+                                </td>
+
+                                <td class="price-cell">
+                                    <h3>$3,500,000</h3>
+                                    <p>Price in JMD</p>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="image-cell">
+                                   
+                                    <%= image_tag "result-car-one.jpg", alt: "Logo", class:"table-image"%>
+                                </td>
+
+                                <td class="details-cell">
+                                    <h3>Toyota Corolla (2022)</h3>
+
+                                    <p><strong>Importer:</strong> Kingston Imports</p>
+                                    <p><strong>Fuel Economy:</strong> 18 km/L</p>
+                                    <p><strong>Dimensions:</strong> W: 1780mm | H: 1435mm | L: 4630mm</p>
+                                    <p><strong>Colour:</strong> Blue</p>
+                                </td>
+
+                                <td class="price-cell">
+                                    <h3>$3,500,000</h3>
+                                    <p>Price in JMD</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="go-to-top-container">
+                    <a href="#" class="go-to-top"> Back To Top </a>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!--Contact Section-->
+        <section id="ContactSection">
+
+            <div class="contact-container">
+            
+                <div class="contact-details">
+                    <h3>Get In Touch With Us</h3>
+                
+                    <ul class="contact-list">
+                        <li>Phone: 876-888-9999</li>
+                        <li>Fax: 876-888-9999</li>
+                    </ul>
+                
+                    <span>Email:</span><a href="mailto:hello@drivehappy.com?subject=Vehicle_Inquiry" class="email">
+                        info@drivehappy.com
+                    </a>
+                
+                    
+                    <div class="social-icons">
+                        <a href="#"><%= image_tag "facebook.png", alt: "Facebook"%></a>
+                        <a href="#"><%= image_tag "instagram.jpeg", alt: "Instagram"%></a>
+                        <a href="#"><%= image_tag "tiktok.png", alt: "Tiktok"%></a>
+                    </div>
+                
+                    <p>Location: 1 Ring Road, Mona, Kingston 7, Jamaica, W.I.</p>
+                </div>
+            
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3794.415442614601!2d-76.74941092408048!3d18.00591348469102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8edb3f25665dbaa7%3A0xe9751e003ca27e7!2sUniversity%20of%20the%20West%20Indies!5e0!3m2!1sen!2sjm!4v1780542634317!5m2!1sen!2sjm" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            
+            </div>
+            <div class="go-to-top-container">
+                <a href="#" class="go-to-top">Back To Top </a>
+            </div>
+        
+        </section>
+     
+
+        <!--Sercvice Section-->
+        <section id="OtherServicesSection">
+
+            <h2>Services We Offer</h2>
+
+            <div class="card-container">
+
+                <!-- Card 1 -->
+                <article class="card">
+                    <%= image_tag "insurancephoto.jpg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Vehicle Insurance</h3>
+                        <p class="card-text">Protect your investment with access to trusted insurance providers offering
+                            comprehensive and third-party coverage options tailored to your vehicle and budget.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card">
+                    <%= image_tag "transportphoto.jpeg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Local Vehicle Transportation</h3>
+                        <p class="card-text"> Need your vehicle delivered? Our transportation partners provide safe and
+                            reliable vehicle delivery services across Jamaica, saving you time and hassle.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                    <%= image_tag "resalephoto.jpg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Vehicle Resale Assistance</h3>
+                        <p class="card-text">Ready for an upgrade? We help connect vehicle owners with potential buyers
+                            and dealers, making the resale process smoother and more convenient.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="card">
+                    <%= image_tag "rentalphoto.jpg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Vehicle Rental</h3>
+                        <p class="card-text">Access a range of rental vehicles for short-term or long-term needs,
+                            whether for business, travel, or temporary transportation while awaiting your purchase.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="card">
+                    <%= image_tag "licensingphoto.jpg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Registration & Licensing</h3>
+                        <p class="card-text">Receive guidance and assistance with vehicle registration, licensing, title
+                            transfers, and other important documentation requirements.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="card">
+                    <%= image_tag "financingphoto.jpg", alt: "Card Graphic", class:"card-image"%>
+                    <div class="card-body">
+                        <h3 class="card-title">Financing Assistance</h3>
+                        <p class="card-text">Explore financing options through our network of financial partners to help
+                            make vehicle ownership more affordable and accessible.</p>
+                        <a href="#" class="card-button">Read More</a>
+                    </div>
+                </article>
+            </div>
+            <div class="go-to-top-container">
+                <a href="#" class="go-to-top">Back To Top </a>
+            </div>
+
+        </section>
+
+
+
+

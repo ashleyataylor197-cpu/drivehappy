@@ -1,0 +1,29 @@
+<% content_for :title, "All Vehicles"%>
+<h2> Our Current Inventory</h2>
+
+
+<div class="results-container">
+    <table class="results-table">
+        <tbody>
+            <%@vehicles.each do |vehicle|%>
+                <tr>
+                    <td class="image-cell">
+                        <%= image_tag "result-car-one.jpg", alt: "Logo", class:"table-image"%>
+                    </td>
+                    <td class="details-cell">
+                        <h3><%= vehicle.make %> <%= vehicle.model %>(<%= vehicle.year %>)</h3>
+                        <p><strong>Importer:</strong> <%= link_to vehicle.company.name, "mailto:#{vehicle.company.email}" %> | <%= link_to vehicle.company.email, "mailto:#{vehicle.company.email}" %> </p>
+                        <p><strong>Fuel Economy:</strong><%= vehicle.mpg %> MPG | <%= (vehicle.mpg * 0.425144).round(2) %> KMPL</p>
+                        <p><strong>Dimensions:</strong> W: <%= vehicle.width %> | H:<%= vehicle.height %> | L: <%= vehicle.length %></p>
+                        <p><strong>Colour:</strong><%= vehicle.colour %></p>
+                    </td>
+                    <td class="price-cell">
+                        <h3><%= number_to_currency(vehicle.priceUSD, unit:"US$") %> | <%= number_to_currency(vehicle.jmd_price, unit:"JA$")%></h3>
+                    </td>
+                </tr>
+            <% end %>
+            
+        </tbody>
+    </table>
+</div>
+
